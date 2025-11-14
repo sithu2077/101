@@ -4,7 +4,7 @@ created: 2025-11-14
 ---
 # What is Bash
 
-Bash is a command-line interpreter and scripting language for Unix-like operating systems like Linux and macOS. Bash stands for - 
+Bash is a command-line interpreter and scripting language for Unix-like operating systems like Linux and macOS. Bash stands for 
 - B - Bourne  
 - A Again 
 - SH - Shell.
